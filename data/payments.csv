@@ -1,0 +1,6 @@
+transaction_id,user_id,amount,status,date
+101,U001,500,Success,2026-06-01
+102,U002,700,Success,2026-06-01
+103,U003,300,Failed,2026-06-02
+104,U001,900,Success,2026-06-03
+105,U004,450,Success,2026-06-04 

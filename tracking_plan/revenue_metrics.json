@@ -1,0 +1,47 @@
+{
+  "project": "Payment Gateway Revenue Tracking",
+
+  "metrics": [
+
+    {
+      "metric_name": "Total Revenue",
+      "definition": "Total amount earned from successful transactions",
+      "formula": "SUM(payment_amount)",
+      "event": "payment_success",
+      "frequency": "Daily"
+    },
+
+    {
+      "metric_name": "Average Transaction Value",
+      "definition": "Average revenue generated per transaction",
+      "formula": "Total Revenue / Number of Transactions",
+      "event": "payment_success",
+      "frequency": "Daily"
+    },
+
+    {
+      "metric_name": "Transaction Success Rate",
+      "definition": "Percentage of successful payments compared to total payment attempts",
+      "formula": "(Successful Payments / Total Attempts) * 100",
+      "event": "payment_status",
+      "frequency": "Daily"
+    },
+
+    {
+      "metric_name": "Monthly Recurring Revenue",
+      "definition": "Recurring income generated from subscription payments",
+      "formula": "SUM(subscription_payment)",
+      "event": "subscription_success",
+      "frequency": "Monthly"
+    },
+
+    {
+      "metric_name": "Customer Lifetime Value",
+      "definition": "Expected revenue generated from a customer during relationship",
+      "formula": "Average Purchase Value × Purchase Frequency × Customer Lifetime",
+      "event": "customer_payment",
+      "frequency": "Monthly"
+    }
+
+  ]
+} 
